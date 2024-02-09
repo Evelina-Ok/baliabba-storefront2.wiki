@@ -35,8 +35,8 @@ send to ErrorSystem
 
 
 ## ClearLoadingScreen
-   Dependencies: data from receiveCategoryData and receiveProductData is ok
-   Remove dom elemnets created by loading screen
+    Dependencies: data from receiveCategoryData and receiveProductData is ok
+    Remove dom elemnets created by loading screen
 
 
 ## BuildNavBar
