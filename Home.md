@@ -1,10 +1,10 @@
-## CreateLoadingScreen
+## createLoadingScreen
     Dependencies: dom element id to built in, loading graphics url
     Create dom element for graphics
     Create dom element for text
 
 
-## GetCategoryData
+## getCategoryData
     Dependencies: api https://dummyjson.com/products/categories
     Fetch data from api
     When data received, convert to usable format
@@ -19,7 +19,7 @@
     send to ErrorSystem
 
 
-## GetProductData
+## getProductData
     Dependencies: api https://dummyjson.com/products
     Fetch data from api
     When data received, convert to usable format
@@ -34,22 +34,22 @@
     send to ErrorSystem
 
 
-## ClearLoadingScreen
+## clearLoadingScreen
     Dependencies: data from receiveCategoryData and receiveProductData is ok
     Remove dom elemnets created by loading screen
 
 
-## BuildNavBar
+## buildNavBar
     Dependencies: dom element to built in
     Create dom element for text
 
 
-## BuildProducts
+## buildProducts
     Dependencies: dom element to built in
     Create dom element for text
 
 
-## ErrorSystem
+## errorSystem
     Dependencies: data from receiveCategoryData and receiveProductData is not ok
     Console log error
 
